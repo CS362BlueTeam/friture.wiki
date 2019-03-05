@@ -1,4 +1,4 @@
-# Team 12 CS 362 Project
+# Team Blue CS 362 Project
 
 ## Contributing
 
